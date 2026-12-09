@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iratxe Gomez — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo" data-page="home">IG<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="#" data-page="home" class="nav-link">Inicio</a>
+      <a href="#" data-page="projects" class="nav-link">Proyectos</a>
+      <a href="#about" class="nav-link nav-anchor">Sobre mí</a>
+    </div>
+    <a href="mailto:iratxe@gomez.dev" class="nav-cta">Hablemos →</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" data-page="home" class="mobile-nav-link">Inicio</a>
+    <a href="#" data-page="projects" class="mobile-nav-link">Proyectos</a>
+    <a href="#about" class="mobile-nav-link mobile-anchor">Sobre mí</a>
+    <a href="mailto:iratxe@gomez.dev" class="mobile-cta">Hablemos →</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PAGE: HOME
+  ══════════════════════════════════════ -->
+  <div class="page active" id="page-home">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-eyebrow">Diseño · Desarrollo · Identidad</div>
+      <h1 class="hero-title">
+        Trabajo que<br />
+        <span class="hero-title-accent">hace ruido</span><br />
+        en silencio.
+      </h1>
+      <div class="hero-meta">
+        <p class="hero-desc">Soy Iratxe Gomez, diseñadora y desarrolladora frontend. Construyo interfaces que tienen algo que decir — y que saben cuándo callarse.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn-primary" data-page="projects">Ver proyectos</a>
+          <a href="#about" class="btn-ghost nav-anchor">Sobre mí ↓</a>
+        </div>
+      </div>
+      <div class="hero-counter">
+        <span class="counter-num" id="heroCounter">07</span>
+        <span class="counter-label">proyectos seleccionados</span>
+      </div>
+      <div class="hero-scroll-hint">scroll</div>
+    </section>
+
+    <!-- Marquee strip -->
+    <div class="marquee-strip">
+      <div class="marquee-track">
+        <span>Diseño de Producto</span><span class="sep">✦</span>
+        <span>Desarrollo Frontend</span><span class="sep">✦</span>
+        <span>Identidad Visual</span><span class="sep">✦</span>
+        <span>UX Research</span><span class="sep">✦</span>
+        <span>Sistemas de Diseño</span><span class="sep">✦</span>
+        <span>Motion Design</span><span class="sep">✦</span>
+        <span>Diseño de Producto</span><span class="sep">✦</span>
+        <span>Desarrollo Frontend</span><span class="sep">✦</span>
+        <span>Identidad Visual</span><span class="sep">✦</span>
+        <span>UX Research</span><span class="sep">✦</span>
+        <span>Sistemas de Diseño</span><span class="sep">✦</span>
+        <span>Motion Design</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="about-left">
+        <span class="section-label">Sobre mí</span>
+        <h2 class="about-title">Obsesionado con los detalles que nadie nota — hasta que faltan.</h2>
+        <div class="about-skills">
+          <div class="skill-group">
+            <span class="skill-group-label">Diseño</span>
+            <span>Figma</span><span>Framer</span><span>After Effects</span>
+          </div>
+          <div class="skill-group">
+            <span class="skill-group-label">Desarrollo</span>
+            <span>HTML/CSS/JS</span><span>React</span><span>Next.js</span>
+          </div>
+          <div class="skill-group">
+            <span class="skill-group-label">Otros</span>
+            <span>Estrategia de marca</span><span>Copywriting</span><span>Prototipado</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="about-portrait">
+          <div class="portrait-placeholder">
+            <span>IG</span>
+          </div>
+        </div>
+        <div class="about-facts">
+          <div class="fact">
+            <span class="fact-num">5+</span>
+            <span class="fact-desc">años de experiencia</span>
+          </div>
+          <div class="fact">
+            <span class="fact-num">30+</span>
+            <span class="fact-desc">clientes satisfechos</span>
+          </div>
+          <div class="fact">
+            <span class="fact-num">∞</span>
+            <span class="fact-desc">tazas de café</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+      <div class="contact-inner">
+        <span class="section-label">Contacto</span>
+        <h2 class="contact-title">¿Tienes un proyecto en mente?</h2>
+        <a href="mailto:iratxe@gomez.dev" class="contact-email">iratxe@gomez.dev</a>
+        <div class="contact-socials">
+          <a href="#" class="social-link">Behance</a>
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">GitHub</a>
+          <a href="#" class="social-link">Dribbble</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Iratxe Gomez</span>
+      <span>Hecho con intención.</span>
+    </footer>
+
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PAGE: PROJECTS LIST
+  ══════════════════════════════════════ -->
+  <div class="page" id="page-projects">
+    <section class="projects-page">
+      <div class="projects-header">
+        <span class="section-label">Todos los proyectos</span>
+        <h1 class="projects-title">Trabajo</h1>
+        <div class="projects-filters">
+          <button class="filter-btn active" data-filter="all">Todo</button>
+          <button class="filter-btn" data-filter="diseño">Diseño</button>
+          <button class="filter-btn" data-filter="desarrollo">Desarrollo</button>
+          <button class="filter-btn" data-filter="identidad">Identidad</button>
+        </div>
+      </div>
+      <div class="projects-list" id="projectsList"></div>
+    </section>
+    <footer class="footer">
+      <span>© 2026 Iratxe Gomez</span>
+      <span>Hecho con intención.</span>
+    </footer>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PAGE: PROJECT DETAIL
+  ══════════════════════════════════════ -->
+  <div class="page" id="page-detail">
+    <section class="detail-page" id="detailContent"></section>
+    <footer class="footer">
+      <span>© 2026 Iratxe Gomez</span>
+      <span>Hecho con intención.</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
