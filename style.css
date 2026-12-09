@@ -556,6 +556,59 @@ body.cursor-hover .cursor-follower { width: 56px; height: 56px; }
 .fact-desc { font-size: 12px; color: var(--muted); }
 
 /* ══════════════════════════════════════
+   EXPERIENCE
+══════════════════════════════════════ */
+.experience {
+  padding: 100px 48px;
+  border-top: 1px solid var(--border);
+}
+
+.experience-list {
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 170px minmax(200px, 0.8fr) 1.2fr;
+  gap: 32px;
+  align-items: baseline;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.25s;
+}
+
+.experience-item:hover { background-color: var(--surface); }
+
+.experience-year {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.experience-role h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.experience-role span {
+  display: block;
+  margin-top: 5px;
+  font-size: 15px;
+  color: var(--lime);
+}
+
+.experience-item p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* ══════════════════════════════════════
    CONTACT
 ══════════════════════════════════════ */
 .contact {
@@ -1017,6 +1070,14 @@ body.cursor-hover .cursor-follower { width: 56px; height: 56px; }
     gap: 48px;
   }
 
+  .experience { padding: 60px 24px; }
+
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 22px 0;
+  }
+
   .contact { padding: 80px 24px; }
 
   .footer { padding: 20px 24px; }
@@ -1114,6 +1175,7 @@ body.cursor-hover .cursor-follower { width: 56px; height: 56px; }
 }
 
 @media (max-width: 900px) {
+  .nav { z-index: 200; }
   .hamburger { display: flex; }
   .nav-cta { display: none; }
 }
